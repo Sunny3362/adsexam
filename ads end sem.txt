@@ -1,0 +1,30 @@
+def calculate_grade(unit1, unit2):
+    average = (unit1 + unit2) / 2
+
+    if average >= 90:
+        return "A"
+    elif average >= 80:
+        return "B"
+    elif average >= 70:
+        return "C"
+    elif average >= 60:
+        return "D"
+    else:
+        return "F"
+
+
+unit1 = 90
+unit2 = 80
+
+average = (unit1 + unit2) / 2
+grade = calculate_grade(unit1, unit2)
+
+assert calculate_grade(90, 80) == "B"
+assert average == 85
+assert grade == "B"
+
+print("Unit 1:", unit1)
+print("Unit 2:", unit2)
+print("Average:", average)
+print("Grade:", grade)
+print("All assertions passed!")
